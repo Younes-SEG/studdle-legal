@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Studdle · Legal</title>
+    <style>
+      :root {
+        --bg: #fff7f2;
+        --surface: #ffffff;
+        --text: #2e2640;
+        --muted: #6e6680;
+        --accent: #6f57d6;
+        --border: #ede6f2;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #1c1828;
+          --surface: #272237;
+          --text: #f3eeff;
+          --muted: #b4aacb;
+          --accent: #c4b6ff;
+          --border: #3b3452;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--text);
+        font:
+          16px/1.6 -apple-system,
+          BlinkMacSystemFont,
+          'Segoe UI',
+          Roboto,
+          sans-serif;
+      }
+      main {
+        max-width: 720px;
+        margin: 0 auto;
+        padding: 24px 16px 64px;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 16px;
+        margin-bottom: 8px;
+      }
+      a {
+        color: var(--accent);
+      }
+      h1 {
+        font-size: 30px;
+        line-height: 1.2;
+        margin: 16px 0 4px;
+      }
+      h2 {
+        font-size: 19px;
+        margin: 28px 0 6px;
+      }
+      .muted {
+        color: var(--muted);
+      }
+      section {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 16px;
+        padding: 4px 20px;
+        margin: 12px 0;
+      }
+      ul {
+        padding-left: 20px;
+      }
+      nav a {
+        margin-right: 16px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <h1>Studdle</h1>
+      <section>
+        <h2>English</h2>
+        <p><a href="en/privacy.html">Privacy Policy</a><br /><a href="en/terms.html">Terms of Use</a></p>
+      </section>
+      <section>
+        <h2>Français</h2>
+        <p>
+          <a href="fr/privacy.html">Politique de confidentialité</a><br /><a href="fr/terms.html"
+            >Conditions d'utilisation</a
+          >
+        </p>
+      </section>
+    </main>
+  </body>
+</html>
